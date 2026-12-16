@@ -7,21 +7,48 @@
 <style>
   *{box-sizing:border-box;margin:0;padding:0;}
   body{
-    min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;
-    font-family:"Microsoft YaHei",sans-serif;color:#1f2d3d;
+    min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;
+    font-family:"Microsoft YaHei",sans-serif;color:#1f2d3d;padding:24px;
     background:
       linear-gradient(45deg,#e9eef5 25%,transparent 25%,transparent 75%,#e9eef5 75%),
       linear-gradient(45deg,#e9eef5 25%,#f7f9fc 25%,#f7f9fc 75%,#e9eef5 75%);
     background-size:32px 32px;background-position:0 0,16px 16px;
   }
   img{width:220px;height:220px;}
-  p{font-size:14px;color:#5f7089;}
-  code{background:#fff;border:1px solid #e2e8f0;border-radius:6px;padding:2px 8px;font-size:13px;}
+  .card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px 22px;display:flex;flex-direction:column;gap:10px;max-width:680px;width:100%;}
+  h1{font-size:18px;}
+  p{font-size:14px;color:#5f7089;line-height:1.7;}
+  code{background:#f1f5f9;border:1px solid #e2e8f0;border-radius:6px;padding:2px 8px;font-size:12.5px;word-break:break-all;}
+  .row{display:flex;flex-direction:column;gap:4px;}
+  .tag{font-size:12px;color:#94a3b8;}
 </style>
 </head>
 <body>
-  <img src="mango-drama-icon.png" alt="芒果短剧图标">
-  <p>芒果短剧图标 · 透明底 PNG</p>
-  <p>图片直链：<code>mango-drama-icon.png</code></p>
+  <picture>
+    <source srcset="mango-drama-icon.webp" type="image/webp">
+    <img src="mango-drama-icon.png" alt="芒果短剧图标" width="512" height="512">
+  </picture>
+
+  <div class="card">
+    <h1>芒果短剧图标 · 透明底</h1>
+    <p>WebP 优先加载，PNG 兜底；下列直链均可直接引用到网页/App。</p>
+
+    <div class="row">
+      <span class="tag">WebP 17KB（jsDelivr fastly 镜像，推荐）</span>
+      <code>https://fastly.jsdelivr.net/gh/mazhangzhao/my-mango-icon@main/mango-drama-icon.webp</code>
+    </div>
+    <div class="row">
+      <span class="tag">PNG 201KB（jsDelivr fastly 镜像，兼容兜底）</span>
+      <code>https://fastly.jsdelivr.net/gh/mazhangzhao/my-mango-icon@main/mango-drama-icon.png</code>
+    </div>
+    <div class="row">
+      <span class="tag">高清 WebP 1024（42KB）</span>
+      <code>https://fastly.jsdelivr.net/gh/mazhangzhao/my-mango-icon@main/mango-drama-icon-1024.webp</code>
+    </div>
+    <div class="row">
+      <span class="tag">GitHub Pages 备用源</span>
+      <code>https://mazhangzhao.github.io/my-mango-icon/mango-drama-icon.webp</code>
+    </div>
+  </div>
 </body>
 </html>
